@@ -1,1 +1,1 @@
-[Java Docs](https://github.com/subhagho/zconfig/blob/master/javadocs/index.html)
+[ZConfig JavaDocs Link](http://subhagho.github.io/zconfig/javadocs/)
